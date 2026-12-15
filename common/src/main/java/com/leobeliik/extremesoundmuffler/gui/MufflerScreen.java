@@ -709,7 +709,7 @@ public class MufflerScreen extends Screen implements ISoundLists, IColorsGui {
 			}
 		}).bounds((int) (getXd() + 153.5), (int) (getYd() + 137.5), 17, 17).build()).visible = isAnchorNewScreen;
 		btnAccept.active = false;
-		btnAccept.setTooltip(Tooltip.create(Component.translatable("new_anchor.btn.accept")));
+		btnAccept.setTooltip(Tooltip.create(Component.translatable("new_anchor.btn.accept.tooltip")));
 
 		//cancel and forget anchor
 		addRenderableWidget(btnCancel = Button.builder(Component.literal("✘").withStyle(ChatFormatting.RED), b ->
