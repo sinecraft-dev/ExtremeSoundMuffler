@@ -207,6 +207,6 @@ public class MuffledSlider extends AbstractWidget implements ISoundLists, IColor
 
     @Override
     public void updateWidgetNarration(NarrationElementOutput elementOutput) {
-        elementOutput.add(NarratedElementType.TITLE, isMuffling ? Component.translatable("slider.btn.volume").toString() + (int) (sliderValue * 100) : this.sound.toString());
+        elementOutput.add(NarratedElementType.TITLE, isMuffling ? Component.translatable("slider.btn.volume", (int) (sliderValue * 100)).getString() : this.sound.toString());
     }
 }
